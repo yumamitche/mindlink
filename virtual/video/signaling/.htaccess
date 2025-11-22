@@ -1,0 +1,13 @@
+# Allow JSON files to be created and read
+<Files "*.json">
+    Order allow,deny
+    Allow from all
+</Files>
+
+# Prevent direct access to directory listing
+Options -Indexes
+
+# Allow PHP to write to this directory
+<Directory "social_worker/virtual/video/signaling">
+    Require all granted
+</Directory>
